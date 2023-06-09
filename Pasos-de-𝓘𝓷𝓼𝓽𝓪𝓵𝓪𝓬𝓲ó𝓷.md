@@ -19,7 +19,7 @@ _Lo que hace Discord es abrir de forma invisible la aplicación que tu le pides,
 >
 >
 >
-> # El tutorial completo de utilización de CustomRP estará disponible próximamente...                   
+# El tutorial completo de utilización de CustomRP estará disponible próximamente...                   
 ![icono_archivo_exe](https://github.com/Adrinsitu/CustomRP/assets/132827987/1e7b513d-63c7-45ee-995a-266624d7042a)
 ![imagen_2023-06-09_111715946](https://github.com/Adrinsitu/CustomRP/assets/132827987/6fc782f3-2eaf-4262-b431-d845061976d8)
 
